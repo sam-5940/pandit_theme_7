@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pandit Suresh Kulkarni — Puja & Ceremony Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#1E8449;
+    --green-dark:#166638;
+    --green-light:#E9F7EF;
+    --gray:#5F6B66;
+    --dark:#1B221D;
+    --white:#FFFFFF;
+    --border:#E1E8E3;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--white); color:var(--dark); font-family:'Inter',sans-serif; font-weight:400; line-height:1.7;}
+  h1,h2,h3{font-family:'Poppins',sans-serif; font-weight:600;}
+  a{text-decoration:none; color:inherit;}
+  .wrap{max-width:1140px; margin:0 auto; padding:0 24px;}
+
+  header{border-bottom:1px solid var(--border); position:sticky; top:0; background:#fff; z-index:50;}
+  nav{display:flex; justify-content:space-between; align-items:center; max-width:1140px; margin:0 auto; padding:18px 24px;}
+  .brand{display:flex; align-items:center; gap:10px; font-family:'Poppins',sans-serif; font-weight:700; font-size:1.15rem; color:var(--dark);}
+  .brand .dot{width:10px; height:10px; border-radius:50%; background:var(--green);}
+  nav ul{list-style:none; display:flex; gap:32px; align-items:center;}
+  nav a{font-size:.92rem; color:var(--gray); font-weight:500;}
+  nav a:hover{color:var(--green);}
+  .nav-cta{background:var(--green); color:#fff; padding:10px 22px; border-radius:6px; font-weight:600; font-size:.88rem;}
+  .nav-cta:hover{background:var(--green-dark);}
+
+  .hero{padding:80px 0 90px;}
+  .hero .wrap{display:grid; grid-template-columns:1.1fr 0.9fr; gap:60px; align-items:center;}
+  .badge{
+    display:inline-flex; align-items:center; gap:8px; background:var(--green-light); color:var(--green-dark);
+    padding:8px 16px; border-radius:100px; font-size:.82rem; font-weight:500; margin-bottom:22px;
+  }
+  .hero h1{font-size:clamp(2.1rem,4.5vw,3rem); line-height:1.25; margin-bottom:20px; color:var(--dark);}
+  .hero h1 span{color:var(--green);}
+  .hero p{color:var(--gray); font-size:1.02rem; max-width:480px; margin-bottom:32px;}
+  .btn{
+    display:inline-block; background:var(--green); color:#fff; font-weight:600;
+    padding:14px 30px; border-radius:6px; font-size:.92rem; transition:background .2s;
+  }
+  .btn:hover{background:var(--green-dark);}
+  .btn-outline{background:#fff; border:1px solid var(--border); color:var(--dark); margin-left:12px;}
+  .btn-outline:hover{border-color:var(--green); color:var(--green);}
+  .hero-visual{
+    aspect-ratio:4/3; background:var(--green-light); border-radius:16px; display:flex; align-items:center; justify-content:center;
+    color:var(--green-dark); font-family:'Poppins',sans-serif; font-weight:600; font-size:1.1rem; text-align:center; padding:30px;
+    border:1px solid var(--border);
+  }
+
+  .stats-bar{background:var(--green-light); padding:36px 0;}
+  .stats-bar .wrap{display:flex; justify-content:space-around; flex-wrap:wrap; gap:20px; text-align:center;}
+  .stats-bar div strong{display:block; font-family:'Poppins',sans-serif; font-size:1.7rem; color:var(--green-dark);}
+  .stats-bar div span{font-size:.85rem; color:var(--gray);}
+
+  section{padding:90px 0;}
+  .section-head{text-align:center; max-width:600px; margin:0 auto 56px;}
+  .section-head .eyebrow{color:var(--green); font-weight:600; font-size:.82rem; letter-spacing:1px; text-transform:uppercase; margin-bottom:10px;}
+  .section-head h2{font-size:2rem; color:var(--dark);}
+  .section-head p{color:var(--gray); margin-top:12px; font-size:.95rem;}
+
+  .grid-services{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:24px;}
+  .service-card{
+    border:1px solid var(--border); border-radius:12px; padding:30px; transition:box-shadow .2s, transform .2s;
+  }
+  .service-card:hover{box-shadow:0 8px 24px rgba(30,132,73,.1); transform:translateY(-3px);}
+  .icon-box{
+    width:48px; height:48px; border-radius:10px; background:var(--green-light); color:var(--green);
+    display:flex; align-items:center; justify-content:center; font-size:1.4rem; margin-bottom:18px;
+  }
+  .service-card h3{font-size:1.1rem; margin-bottom:8px;}
+  .service-card p{color:var(--gray); font-size:.9rem;}
+
+  .about{background:var(--green-light);}
+  .about .wrap{display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;}
+  .about-visual{aspect-ratio:1; background:#fff; border-radius:16px; border:1px solid var(--border); display:flex; align-items:center; justify-content:center; color:var(--green-dark); font-family:'Poppins',sans-serif; font-size:1rem; max-width:300px;}
+  .about h2{font-size:1.9rem; margin-bottom:16px;}
+  .about p{color:var(--gray); margin-bottom:14px; font-size:.95rem;}
+  .check-list{list-style:none; margin-top:18px;}
+  .check-list li{padding-left:28px; position:relative; margin-bottom:10px; font-size:.92rem; color:var(--dark);}
+  .check-list li::before{content:"✓"; position:absolute; left:0; color:var(--green); font-weight:700;}
+
+  .pricing{background:#fff;}
+  .price-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:24px;}
+  .price-card{border:1px solid var(--border); border-radius:12px; padding:34px 28px; text-align:center;}
+  .price-card.featured{border:2px solid var(--green); position:relative;}
+  .price-card.featured::before{
+    content:"Most Booked"; position:absolute; top:-13px; left:50%; transform:translateX(-50%);
+    background:var(--green); color:#fff; font-size:.72rem; padding:4px 14px; border-radius:100px; font-weight:600;
+  }
+  .price-card h3{font-size:1.1rem; margin-bottom:10px;}
+  .price-card .price{font-family:'Poppins',sans-serif; font-size:1.9rem; color:var(--green-dark); font-weight:700; margin-bottom:16px;}
+  .price-card .price span{font-size:.8rem; color:var(--gray); font-weight:400;}
+  .price-card ul{list-style:none; text-align:left; margin-bottom:24px;}
+  .price-card ul li{padding:8px 0; border-top:1px solid var(--border); font-size:.88rem; color:var(--gray);}
+  .price-card ul li:first-child{border-top:none;}
+
+  .testimonials{background:var(--dark); color:#fff;}
+  .testimonials .section-head h2{color:#fff;}
+  .testimonials .section-head p{color:#b8c2bc;}
+  .t-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:24px;}
+  .t-card{background:#232b25; border-radius:12px; padding:28px;}
+  .t-card p{color:#d8e0da; font-size:.92rem; margin-bottom:16px;}
+  .t-card .name{color:var(--green); font-size:.85rem; font-weight:600;}
+
+  .cta-band{background:var(--green); color:#fff; text-align:center; padding:70px 24px;}
+  .cta-band h2{color:#fff; font-size:2rem; margin-bottom:14px;}
+  .cta-band p{color:#dcf0e2; margin-bottom:28px;}
+  .cta-band .btn{background:#fff; color:var(--green-dark);}
+  .cta-band .btn:hover{background:#eafaf0;}
+
+  footer{background:var(--dark); color:#9fa79f; padding:50px 0 24px;}
+  .footer-grid{display:grid; grid-template-columns:2fr 1fr 1fr; gap:40px; margin-bottom:34px;}
+  .footer-grid h4{color:#fff; font-size:.95rem; margin-bottom:14px; font-family:'Poppins',sans-serif;}
+  .footer-grid ul{list-style:none;}
+  .footer-grid li{margin-bottom:8px; font-size:.88rem;}
+  .footer-bottom{border-top:1px solid #333; padding-top:20px; text-align:center; font-size:.82rem;}
+
+  @media(max-width:760px){
+    .hero .wrap{grid-template-columns:1fr;}
+    .about .wrap{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+    nav ul li:not(.nav-cta-li){display:none;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="brand"><span class="dot"></span>Pandit Suresh Kulkarni</div>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#pricing">Packages</a></li>
+      <li><a href="#contact" class="nav-cta">Book Now</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="badge">🕉 Trusted by 500+ families</div>
+      <h1>Professional Puja Services for <span>Every Occasion</span></h1>
+      <p>Book a verified, experienced pandit for weddings, housewarmings, and religious ceremonies — reliable, punctual, and fully explained in advance.</p>
+      <a href="#contact" class="btn">Book a Consultation</a>
+      <a href="#services" class="btn btn-outline">View Services</a>
+    </div>
+    <div class="hero-visual">Ceremony Photo<br>Placeholder</div>
+  </div>
+</section>
+
+<div class="stats-bar">
+  <div class="wrap">
+    <div><strong>18+</strong><span>Years of Experience</span></div>
+    <div><strong>500+</strong><span>Ceremonies Performed</span></div>
+    <div><strong>4.9/5</strong><span>Average Rating</span></div>
+    <div><strong>24hr</strong><span>Response Time</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Our Services</div>
+      <h2>Ceremonies We Offer</h2>
+      <p>Every ceremony is performed with correct procedure, clear pricing, and no hidden surprises.</p>
+    </div>
+    <div class="grid-services">
+      <div class="service-card"><div class="icon-box">🏠</div><h3>Griha Pravesh</h3><p>Complete housewarming rites for new homes and apartments.</p></div>
+      <div class="service-card"><div class="icon-box">💍</div><h3>Wedding Ceremonies</h3><p>Full vivah rites including engagement and main wedding rituals.</p></div>
+      <div class="service-card"><div class="icon-box">🙏</div><h3>Satyanarayan Puja</h3><p>Traditional puja for prosperity and family well-being.</p></div>
+      <div class="service-card"><div class="icon-box">🔥</div><h3>Havan Services</h3><p>Fire ceremonies for purification and new beginnings.</p></div>
+      <div class="service-card"><div class="icon-box">👶</div><h3>Naming Ceremony</h3><p>Namkaran rituals performed with correct naksatra timing.</p></div>
+      <div class="service-card"><div class="icon-box">📿</div><h3>Custom Ceremonies</h3><p>Any specific ritual your family tradition requires.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-visual">Panditji<br>Photo</div>
+    <div>
+      <div class="eyebrow" style="color:var(--green); font-weight:600; font-size:.82rem; text-transform:uppercase; letter-spacing:1px; margin-bottom:10px;">About</div>
+      <h2>Reliable, Experienced, Easy to Work With</h2>
+      <p>Pandit Suresh Kulkarni has performed ceremonies for over 500 families across the region, known for being punctual, clearly communicative, and thorough in explaining each ritual.</p>
+      <p>Every booking starts with a short call to confirm the ceremony type, timing, and any specific family customs.</p>
+      <ul class="check-list">
+        <li>Transparent, fixed pricing with no surprises</li>
+        <li>Ceremony items list provided in advance</li>
+        <li>Available across the city and nearby towns</li>
+        <li>Fluent in Hindi, Marathi, and English</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Packages</div>
+      <h2>Simple, Transparent Pricing</h2>
+      <p>Choose a package or request a custom quote for your ceremony.</p>
+    </div>
+    <div class="price-grid">
+      <div class="price-card">
+        <h3>Basic Puja</h3>
+        <div class="price">₹2,100 <span>/ ceremony</span></div>
+        <ul><li>1-hour ceremony</li><li>Standard mantras</li><li>Puja guidance sheet</li></ul>
+        <a href="#contact" class="btn btn-outline" style="margin:0;">Choose Plan</a>
+      </div>
+      <div class="price-card featured">
+        <h3>Full Ceremony</h3>
+        <div class="price">₹5,500 <span>/ ceremony</span></div>
+        <ul><li>Up to 3-hour ceremony</li><li>Complete ritual procedure</li><li>Items list & shopping guide</li><li>Pre-ceremony consultation call</li></ul>
+        <a href="#contact" class="btn" style="margin:0;">Choose Plan</a>
+      </div>
+      <div class="price-card">
+        <h3>Wedding Package</h3>
+        <div class="price">Custom <span>quote</span></div>
+        <ul><li>Multi-day ceremonies</li><li>Full coordination</li><li>Travel included (local)</li></ul>
+        <a href="#contact" class="btn btn-outline" style="margin:0;">Get a Quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow" style="color:var(--green);">Testimonials</div><h2>What Clients Say</h2></div>
+    <div class="t-grid">
+      <div class="t-card"><p>"Very professional and punctual. Explained every step of the puja clearly."</p><div class="name">Rohit Sharma</div></div>
+      <div class="t-card"><p>"Made our griha pravesh so smooth. Highly recommend booking early."</p><div class="name">Kavita Joshi</div></div>
+      <div class="t-card"><p>"Fair pricing, no surprises. Panditji was excellent with our elders too."</p><div class="name">Amit Patil</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band" id="contact">
+  <h2>Ready to Book Your Ceremony?</h2>
+  <p>Get in touch and we'll confirm your date within 24 hours.</p>
+  <a href="tel:+919812340000" class="btn">Call +91 98123 40000</a>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Pandit Suresh Kulkarni</h4>
+        <p style="font-size:.88rem; max-width:280px;">Professional, reliable puja and ceremony services for families across the region.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul><li><a href="#services">Services</a></li><li><a href="#pricing">Packages</a></li><li><a href="#about">About</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li>+91 98123 40000</li><li>suresh@example.com</li><li>Nagpur, Maharashtra</li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Pandit Suresh Kulkarni. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>
